@@ -1,0 +1,16 @@
+/*Comment */
+
+h1 {
+    font-size: 5vw;
+}
+h2 {
+    font-size: 4vw;
+}
+
+h1, h2, h3, h4 {
+    text-align: center;
+}
+
+a {
+    font-size: 1.8vw;
+}
