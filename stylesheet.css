@@ -11,6 +11,13 @@ h1, h2, h3, h4 {
     text-align: center;
 }
 
+.main_content_skip {
+    display: none;
+}
+
 a {
     font-size: 1.8vw;
+}
+.introduction {
+    text-align: center;
 }
