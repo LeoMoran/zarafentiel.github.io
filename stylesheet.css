@@ -11,13 +11,39 @@ h1, h2, h3, h4 {
     text-align: center;
 }
 
-.main_content_skip {
-    display: none;
+body {
+    padding: 1%;
+    align-self: center;
+    background-color: #fff3af;
 }
 
 a {
     font-size: 1.8vw;
 }
+
+.main_content_skip {
+    display: none;
+}
+
+.mainBody {
+    border: solid #a6ea9b;
+    background-color: #a6ea9b;
+    border-radius: 15px;
+    font-size: 100%;
+    border-top-left-radius: 0px;
+    padding: 0%;
+}  
+
+
+ul {
+    font-size: 2vw;
+}
+
+footer {
+    font-size: 1.5vw;
+    padding-left: 0.5%;
+}
+
 .introduction {
     text-align: center;
 }
@@ -41,4 +67,21 @@ a {
 
 .navItem {
     display: inline-block;
+}
+
+.topNav {
+    margin-bottom: -.35%;
+    padding-bottom: 0%;
+    
+}
+
+.topNav a{
+    text-decoration: none;
+    margin-right: 3vw;
+    font-size: 3vw;
+    color: rgba(0, 0, 0, 0.776);
+    border-top-right-radius: 0px;
+    padding-left: 1%;
+    padding-right: 1%;
+    background-color: #96d68c;
 }
