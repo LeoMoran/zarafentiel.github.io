@@ -15,7 +15,9 @@ body {
     padding: 1%;
     align-self: center;
     background-color: #fff3af;
+    font-family: 'Times New Roman', Times, serif;
 }
+
 
 a {
     font-size: 1.8vw;
@@ -46,6 +48,9 @@ footer {
 
 .introduction {
     text-align: center;
+    color: white;
+    padding-left: 5%;
+    padding-right: 5%;
 }
 
 .dropdown {
@@ -59,6 +64,24 @@ footer {
   min-width: 130px;
   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
   padding: 12px 16px;
+}
+
+/* Links inside dropdown content */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #f1f1f1
+}
+
+/* Change background color of dropdown button on hover */
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
 }
 
 .dropdown:hover .dropdown-content {
@@ -75,7 +98,7 @@ footer {
     
 }
 
-.topNav a{
+.tab {
     text-decoration: none;
     margin-right: 3vw;
     font-size: 3vw;
@@ -84,4 +107,41 @@ footer {
     padding-left: 1%;
     padding-right: 1%;
     background-color: #96d68c;
+    
+}
+
+/* Dropup Button */
+.dropbtn {
+  background-color: #3498DB;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+}
+
+/* The container <div> - needed to position the dropup content */
+.dropup {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropup content (Hidden by Default) */
+.dropup-content {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 2; /* Determines if the content appears above or below the other content */
+  left: -30%;
+}
+
+/* Show the dropup menu on hover */
+.dropup:hover .dropup-content {
+  display: block;
+}
+
+/* Change the background color of the dropup button when the dropup content is shown */
+.dropup:hover .dropbtn {
+  background-color: #2980B9;
 }
