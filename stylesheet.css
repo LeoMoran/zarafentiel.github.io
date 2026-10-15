@@ -145,3 +145,8 @@ footer {
 .dropup:hover .dropbtn {
   background-color: #2980B9;
 }
+
+.modalImage:hover {
+    transform: scale(1.05);
+}
+
