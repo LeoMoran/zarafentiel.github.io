@@ -101,7 +101,7 @@ footer {
 .tab {
     text-decoration: none;
     margin-right: 3vw;
-    font-size: 3vw;
+    font-size: 2vw;
     color: rgba(0, 0, 0, 0.776);
     border-top-right-radius: 0px;
     padding-left: 1%;
@@ -110,7 +110,7 @@ footer {
     
 }
 
-/* Dropup Button */
+/* Drop/down Button */
 .dropbtn {
   background-color: #3498DB;
   color: white;
@@ -141,7 +141,7 @@ footer {
   display: block;
 }
 
-/* Change the background color of the dropup button when the dropup content is shown */
+/* Change the background color of the dropup button when the dropdown/up content is shown */
 .dropup:hover .dropbtn {
   background-color: #2980B9;
 }
@@ -150,3 +150,6 @@ footer {
     transform: scale(1.05);
 }
 
+.modal-content, img {
+  align-content: center;
+}
