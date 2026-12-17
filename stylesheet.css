@@ -1,155 +1,92 @@
-/*Comment */
+/* comment */
 
 h1 {
     font-size: 5vw;
-}
-h2 {
-    font-size: 4vw;
-}
-
-h1, h2, h3, h4 {
     text-align: center;
+    color: white;
 }
-
+a {
+    font-size: 1.8vw;
+    text-decoration: none;
+}
+p{
+    color: black;
+    font-size: 1.25vw;
+}
 body {
     padding: 1%;
     align-self: center;
-    background-color: #fff3af;
-    font-family: 'Times New Roman', Times, serif;
+    background-color: #000000;
+    font-family:Georgia, 'Times New Roman', Times, serif
 }
-
-
-a {
-    font-size: 1.8vw;
-}
-
 .main_content_skip {
     display: none;
 }
-
-.mainBody {
-    border: solid #a6ea9b;
-    background-color: #a6ea9b;
-    border-radius: 15px;
-    font-size: 100%;
-    border-top-left-radius: 0px;
-    padding: 0%;
-}  
-
-
-ul {
-    font-size: 2vw;
-}
-
-footer {
-    font-size: 1.5vw;
-    padding-left: 0.5%;
-}
-
-.introduction {
+.Introduction {
     text-align: center;
-    color: white;
     padding-left: 5%;
     padding-right: 5%;
-}
+    font-size: 1.25vw;
 
+}
+.tab {
+    color: white;
+    text-decoration: none;
+    padding-right: 1%;
+    padding-left: 1%;
+    font-size: 2vw;
+}
 .dropdown {
-  position: relative;
+    position: relative;
 }
-
+.dropdownTab {
+    font-size: 1.2vw;
+}
+.dropdownTabSpacing {
+    font-size: 2vw;
+}
 .dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: #f9f9f9;
-  min-width: 130px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-  padding: 12px 16px;
+    display: none;
+    position: absolute;
+    background-color:white;
+    min-width: 130px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 16px;
 }
-
-/* Links inside dropdown content */
-.dropdown-content a {
-  color: black;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
+.dropdown:hover .dropdown-content{
+    display: block;
 }
-
-/* Change color of dropdown links on hover */
-.dropdown-content a:hover {
-  background-color: #f1f1f1
-}
-
-/* Change background color of dropdown button on hover */
-.dropdown:hover .dropbtn {
-  background-color: #3e8e41;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-
 .navItem {
     display: inline-block;
 }
 
-.topNav {
-    margin-bottom: -.35%;
-    padding-bottom: 0%;
-    
+.mainBody {
+    border: solid black;
+    background-color: rgb(181, 180, 180);
+    border-radius: 0px;
+    font-size: 100%;
+    padding: 1%;
+    border-top-left-radius: 0px;
 }
-
-.tab {
-    text-decoration: none;
-    margin-right: 3vw;
-    font-size: 2vw;
-    color: rgba(0, 0, 0, 0.776);
-    border-top-right-radius: 0px;
-    padding-left: 1%;
-    padding-right: 1%;
-    background-color: #96d68c;
-    
+.dropdownImg {
+    position: relative;
 }
-
-/* Drop/down Button */
-.dropbtn {
-  background-color: #3498DB;
-  color: white;
-  padding: 16px;
-  font-size: 16px;
-  border: none;
+.dropdownImg-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
 }
-
-/* The container <div> - needed to position the dropup content */
-.dropup {
-  position: relative;
-  display: inline-block;
+.dropdownImg:active .dropdownImg-content {
+    display: block;
 }
-
-/* Dropup content (Hidden by Default) */
-.dropup-content {
-  display: none;
-  position: absolute;
-  bottom: 100%;
-  min-width: 160px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-  z-index: 2; /* Determines if the content appears above or below the other content */
-  left: -30%;
+.desc {
+    padding: 15px;
+    text-align: center;
 }
-
-/* Show the dropup menu on hover */
-.dropup:hover .dropup-content {
-  display: block;
+.modalImg:hover {
+    transform: scale(1.03);
 }
-
-/* Change the background color of the dropup button when the dropdown/up content is shown */
-.dropup:hover .dropbtn {
-  background-color: #2980B9;
-}
-
-.modalImage:hover {
-    transform: scale(1.05);
-}
-
-.modal-content, img {
-  align-content: center;
+.modal-content{
+    align-content: center;
 }
