@@ -2,7 +2,6 @@
 
 h1 {
     font-size: 5vw;
-    text-align: center;
     color: white;
 }
 a {
@@ -95,4 +94,8 @@ ul {
 }
 .modal-content{
     align-content: center;
+}
+.logo{
+    width: 10%; 
+    margin-right: 15%;
 }
